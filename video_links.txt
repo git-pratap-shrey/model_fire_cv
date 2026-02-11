@@ -1,0 +1,7 @@
+# Video Download Links
+# Paste your video download links below so others can download test videos.
+# These videos are required to run the detection script (detectsmofire.py).
+
+firesmo22.mp4: <paste link here>
+fire.mp4: <paste link here>
+firesmo.mp4: <paste link here>
