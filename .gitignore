@@ -1,0 +1,15 @@
+# Videos
+*.mp4
+*.avi
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large train1 weights (using train2 instead)
+runs/detect/train/
+
+# Last checkpoint (not needed)
+**/last.pt
