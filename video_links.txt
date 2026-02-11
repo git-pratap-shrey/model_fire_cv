@@ -2,6 +2,9 @@
 # Paste your video download links below so others can download test videos.
 # These videos are required to run the detection script (detectsmofire.py).
 
-firesmo22.mp4: <paste link here>
-fire.mp4: <paste link here>
-firesmo.mp4: <paste link here>
+model link : https://mega.nz/file/grBWyAKD#GBjsziaO5JIfjhvrWub6JNImu9F9gtf7maoVFgnrIJE
+
+video links :
+            https://mega.nz/file/QrAThS5K#pmiCuYfaUq3jes8JZ57gwvhAGtrBIeaF3_lzSv4OgvM
+            https://mega.nz/file/57BlUDYL#lp3UC3Dvd6_uLMNJpeejvzy_qOOz5hcIKulXCZ54NXg
+            https://mega.nz/file/E65wybpa#skJiDzN6cfoaPHoqMq8s62l4AX7Mpte41kfZCQrxQf0

@@ -1,13 +1,39 @@
 from ultralytics import YOLO
 import cv2
+import sys
+import glob
+import os
 
 # ==============================
 # CONFIG
 # ==============================
 MODEL_PATH = "runs/detect/train2/weights/best.pt"
-VIDEO_SOURCE = "firesmo22.mp4"       # 0 = webcam or "fire.mp4"
 CONF_THRESHOLD = 0.3
 REQUIRED_FRAMES = 60    # fire+smoke must persist this long
+
+# ==============================
+# VIDEO SOURCE (dynamic)
+# ==============================
+if len(sys.argv) > 1:
+    arg = sys.argv[1]
+    VIDEO_SOURCE = 0 if arg == "0" else arg
+else:
+    videos = sorted(glob.glob("*.mp4"))
+    if not videos:
+        print("No .mp4 files found in current directory.")
+        print("Usage: python detectsmofire.py <video_file_or_0_for_webcam>")
+        sys.exit(1)
+    elif len(videos) == 1:
+        VIDEO_SOURCE = videos[0]
+        print(f"Auto-selected: {VIDEO_SOURCE}")
+    else:
+        print("Available videos:")
+        for i, v in enumerate(videos):
+            print(f"  [{i}] {v}")
+        choice = input("Pick a video (number): ").strip()
+        VIDEO_SOURCE = videos[int(choice)]
+
+print(f"Using: {VIDEO_SOURCE}")
 
 # ==============================
 # INIT
